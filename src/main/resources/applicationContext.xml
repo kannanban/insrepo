@@ -1,0 +1,4 @@
+
+<beans>
+    <bean id="policyService" class="com.enterprise.insurance.policy.PolicyService"/>
+</beans>
